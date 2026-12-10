@@ -125,3 +125,7 @@ figcaption { text-align: center; font-size: 12px; color: #45645b; margin-top: 17
 .brand img { border-radius: 9px; }
 .document a, .footer-inner a { overflow-wrap: anywhere; }
 .document p { text-wrap: pretty; }
+
+.store-badge { display: inline-flex; }
+.store-badge img { height: 48px; width: auto; }
+.trademark { display: block; margin-top: 4px; max-width: 65ch; }
