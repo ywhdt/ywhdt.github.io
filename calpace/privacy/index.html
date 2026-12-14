@@ -9,8 +9,8 @@
   <link rel="canonical" href="https://ywhdt.github.io/calpace/privacy/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/calpace/privacy/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/calpace/en/privacy/">
-  <link rel="icon" href="/calpace/assets/app-icon.png">
-  <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png">
+  <link rel="icon" href="/calpace/assets/app-icon.png?v=20261215">
+  <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="stylesheet" href="/calpace/assets/design.css?v=20261213">
   <link rel="stylesheet" href="/calpace/assets/site.css?v=20261213">
   <meta property="og:type" content="website">
@@ -23,7 +23,7 @@
   <a class="skip" href="#main">跳到主要内容</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="/calpace/"><img src="/calpace/assets/app-icon.png" alt="" width="38" height="38">CalPace</a>
+      <a class="brand" href="/calpace/"><img src="/calpace/assets/app-icon.png?v=20261215" alt="" width="38" height="38">CalPace</a>
       <nav aria-label="主导航">
         <a href="/calpace/">首页</a>
         <a href="/calpace/support/">支持</a>
@@ -52,7 +52,7 @@
         <a class="to-top" href="#top"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>返回顶部</a>
       </aside>
       <article class="document">
-          <p>更新日期：2026 年 10 月 16 日。开发者：ZHANG WENTIAN。</p>
+          <p>2026 年 12 月 15 日更新。开发者为 ZHANG WENTIAN。</p>
         <section id="on-device">
           <h2>本机数据</h2>
           <p>餐食、模板、计划、身体资料、草稿、对话和助手偏好保存在设备本机。无需注册 CalPace 账号；不提供餐食云同步，不出售个人资料或用于广告追踪。</p>
@@ -60,7 +60,7 @@
         </section>
         <section id="assistant">
           <h2>AI 与发送授权</h2>
-          <p>默认使用 Apple 智能，由 Apple 专用云计算（Private Cloud Compute，PCC）处理请求。也可连接你自己的 Google（Gemini API）或 OpenAI（API）服务。首次向每个服务发送前，独立确认窗口说明接收方、内容与用途，并取得你的明确授权。打开对话、添加照片或切换服务不会发送助手数据。可在设置 → 隐私政策中撤销授权；扩大数据范围需要重新授权。服务不可用时不会自动转交其他服务商。</p>
+          <p>可用时默认使用 Apple 智能，由 Apple 专用云计算（Private Cloud Compute，PCC）处理请求。即使设备不支持 Apple 智能，也可自行连接 Google（Gemini API）或 OpenAI（API）。首次向每个服务发送前，独立确认窗口说明接收方、内容与用途，并取得你的明确授权。打开对话、添加照片或切换服务不会发送助手数据。可在设置 → 隐私政策中撤销授权。扩大数据范围需要重新授权。服务不可用时不会自动转交其他服务商。</p>
           <p>你提交的文字、所选照片和相关对话。根据任务需要，助手还可能读取并发送相关餐食及营养记录、模板、目标计划、已保存的身体与活动资料（包括性别、年龄、身高和体重），以及饮食偏好。</p>
           <p>用于理解你的请求、估算营养和执行你要求的记录操作。</p>
           <p>使用 Apple 智能时，CalPace 不提供网页搜索。支持搜索的服务可按任务使用搜索，查询及相关上下文由其处理。包装食品查询仅将商品条码发送至 Open Food Facts，不发送照片。</p>
@@ -74,8 +74,9 @@
         </section>
         <section id="photos">
           <h2>照片</h2>
-          <p>拍摄照片时按需申请相机授权，相册仅读取你选中的照片。加入附件不会自动发送；图片发送前重新处理以去除位置等元数据。</p>
-          <p>未发送或待重试的附件会保留在本机。照片保留开启时保存当前及上一段对话的照片；关闭时移除已处理的照片。清除对话会移除相关附件。</p>
+          <p>相机仅在拍照时请求授权，相册仅读取你选中的照片。添加照片不会自动发送，发送前会移除位置等元数据。CalPace 1.1 在本机保留当前和上一段对话及其附件，包括未发送和待重试的照片。追问时，最近一次发送的照片可能会再次发给同一服务。清除对话或对话无法再恢复时，相关附件会一并删除。</p>
+          <p>餐食照片仅保存在本机，清除本机数据时会一并删除。只有主动将照片附加到对话并发送，助手才会收到照片。记餐时，助手可从你发送的照片中选一张，作为草稿和餐食的本机封面。你可以在编辑餐食时移除或更换。</p>
+          <p>在 CalPace 1.0.1 中，已处理的对话照片是否保存在本机取决于你的照片保留设置。未发送和待重试的照片会留在本机，直到发送或清除。</p>
         </section>
         <section id="food">
           <h2>食品查询与来源</h2>

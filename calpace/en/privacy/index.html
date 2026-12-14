@@ -9,8 +9,8 @@
   <link rel="canonical" href="https://ywhdt.github.io/calpace/en/privacy/">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/calpace/privacy/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/calpace/en/privacy/">
-  <link rel="icon" href="/calpace/assets/app-icon.png">
-  <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png">
+  <link rel="icon" href="/calpace/assets/app-icon.png?v=20261215">
+  <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="stylesheet" href="/calpace/assets/design.css?v=20261213">
   <link rel="stylesheet" href="/calpace/assets/site.css?v=20261213">
   <meta property="og:type" content="website">
@@ -23,7 +23,7 @@
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap bar">
-      <a class="brand" href="/calpace/en/"><img src="/calpace/assets/app-icon.png" alt="" width="38" height="38">CalPace</a>
+      <a class="brand" href="/calpace/en/"><img src="/calpace/assets/app-icon.png?v=20261215" alt="" width="38" height="38">CalPace</a>
       <nav aria-label="Main">
         <a href="/calpace/en/">Home</a>
         <a href="/calpace/en/support/">Support</a>
@@ -52,7 +52,7 @@
         <a class="to-top" href="#top"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>Back to top</a>
       </aside>
       <article class="document">
-          <p>Updated October 16, 2026. Developer: ZHANG WENTIAN.</p>
+          <p>Updated December 15, 2026 by ZHANG WENTIAN.</p>
         <section id="on-device">
           <h2>On-device data</h2>
           <p>Meals, templates, plans, body information, drafts, conversations and assistant preferences stay on your device. No CalPace account is required. The app does not provide meal cloud sync, sell personal information or use it for advertising tracking.</p>
@@ -60,7 +60,7 @@
         </section>
         <section id="assistant">
           <h2>AI and sending permission</h2>
-          <p>By default, CalPace uses Apple Intelligence. Apple processes requests using Private Cloud Compute (PCC). You may connect your own Google (Gemini API) or OpenAI (API) service. Before sending to each service for the first time, a separate confirmation shows the recipient, data and purpose and requests your explicit permission. Opening a conversation, adding a photo or switching services sends no assistant data. Permission can be revoked in Settings → Privacy policy. New data scope requires new permission; an unavailable service does not trigger forwarding to another provider.</p>
+          <p>CalPace uses Apple Intelligence by default when available. Apple processes requests using Private Cloud Compute (PCC). You can connect your own Google (Gemini API) or OpenAI (API) service even on devices without Apple Intelligence. Before sending to each service for the first time, a separate confirmation shows the recipient, data and purpose and requests your explicit permission. Opening a conversation, adding a photo or switching services sends no assistant data. Permission can be revoked in Settings → Privacy policy. New data scope requires new permission. An unavailable service does not trigger forwarding to another provider.</p>
           <p>Your submitted text, selected photos and relevant conversation context. For the task, the assistant may also read and send related meals and nutrients, templates, targets, saved body and activity information (including sex, age, height and weight), and dietary preferences.</p>
           <p>To understand your request, estimate nutrition and carry out the record operations you request.</p>
           <p>Web search is unavailable in CalPace when using Apple Intelligence. Services supporting search may use it for a task and process queries and related context. Packaged-food lookup sends only the product barcode to Open Food Facts, not photos.</p>
@@ -74,8 +74,9 @@
         </section>
         <section id="photos">
           <h2>Photos</h2>
-          <p>Camera permission is requested when you take a photo; the photo picker reads only selected photos. Adding an attachment does not send it. Images are reprocessed before submission to remove metadata such as location.</p>
-          <p>Unsent or retryable attachments stay on the device. When photo retention is enabled, photos from the current and previous conversation are retained. Disabling it removes processed photos. Clearing conversations removes associated attachments.</p>
+          <p>CalPace requests camera access when you take a photo. The photo picker reads only the photos you select. Adding a photo does not send it. CalPace removes metadata such as location before sending. In CalPace 1.1, this device keeps the current and previous chats with their attachments, including unsent photos and those awaiting a retry. Follow-ups may resend the most recent photos to the same service. Attachments are deleted when a chat is cleared or can no longer be restored.</p>
+          <p>Meal photos stay on this device and are deleted when you clear local data. The assistant receives a meal photo only if you attach it to a chat and send it. When logging a meal, the assistant may use one of the photos you send as a local cover for the draft and meal. You can remove or replace it when editing the meal.</p>
+          <p>In CalPace 1.0.1, your photo retention setting determines whether processed chat photos stay on your device. Unsent photos and those awaiting a retry stay on the device until sent or cleared.</p>
         </section>
         <section id="food">
           <h2>Food lookup and sources</h2>
