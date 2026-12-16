@@ -12,7 +12,7 @@
   <link rel="icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="stylesheet" href="/calpace/assets/design.css?v=20261213">
-  <link rel="stylesheet" href="/calpace/assets/site.css?v=20261213">
+  <link rel="stylesheet" href="/calpace/assets/site.css?v=20261217">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CalPace">
   <meta property="og:url" content="https://ywhdt.github.io/calpace/en/">
@@ -24,7 +24,7 @@
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
-  <script defer src="/calpace/assets/budget.js"></script>
+  <script defer src="/calpace/assets/budget.js?v=20261217"></script>
 </head>
 <body id="top" class="overview">
   <a class="skip" href="#main">Skip to content</a>
@@ -64,9 +64,9 @@
     <section class="wrap split story" id="log" aria-labelledby="photo-title">
       <div class="copy">
         <p class="label"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M4.5 6.5h3l1.6-2.7h5.8l1.6 2.7h3A2.5 2.5 0 0 1 22 9v8.5a2.5 2.5 0 0 1-2.5 2.5h-15A2.5 2.5 0 0 1 2 17.5V9a2.5 2.5 0 0 1 2.5-2.5Z"/><circle cx="12" cy="13" r="4"/></svg>Optional AI assistant</p>
-        <h2 id="photo-title">From photo <br>to food log.</h2>
-        <p>Describe what you ate or send a photo with your portion. Once you log the meal, you can check nutrition sources, adjust the portion or undo the last change.</p>
-        <p>When available, Apple Intelligence processes requests in the cloud by default, with no API key required. With CalPace 1.1, you can connect your own AI service even without Apple Intelligence.</p>
+        <h2 id="photo-title">Snap a photo.<br>Log your meal.</h2>
+        <p>Send a meal photo and tell the assistant how much you ate. For a more precise estimate, add a photo of the nutrition label.</p>
+        <p>After logging, you can check the nutrition sources, adjust your portion or undo the last change.</p>
         <a class="more" href="/calpace/en/support/#assistant">See assistant requirements<svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M4.5 12h14m-6-6.5L19 12l-6.5 6.5"/></svg></a>
       </div>
       <div class="photo-pair">
@@ -77,10 +77,10 @@
         </picture>
       </div>
     </section>
-    <section class="budget" aria-labelledby="budget-title">
+    <section id="budget" class="budget" aria-labelledby="budget-title">
       <div class="wrap split">
         <div class="copy">
-          <p class="label"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6a6 6 0 1 1-5.2 9"/></svg>Daily budget</p>
+          <p class="label"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M2 18a10 10 0 0 1 13.5-9.4M20.2 12.3A10 10 0 0 1 22 18M9 18h6"/><circle cx="18" cy="10" r="2.2"/></svg>Daily budget</p>
           <h2 id="budget-title">What’s left in <br>today’s budget?</h2>
           <p>Set daily calorie and nutrient targets. Each meal updates your progress for the day.</p>
           <fieldset hidden>
@@ -95,19 +95,42 @@
             </label>
             <label>
               <input type="radio" name="meal" value="2">
-              <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M10 3a9.2 9.2 0 1 0 11 11A8 8 0 0 1 10 3Z"/><path d="M17.5 3v5M15 5.5h5"/></svg><span>Dinner<small>Chicken primavera</small></span><span>618 kcal</span></span>
+              <span><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><circle cx="15.5" cy="7.5" r="4.5"/><path d="M2 14c6 0 10 3 14 7M8 20c4-4 8-6 14-6"/></svg><span>Dinner<small>Chicken primavera</small></span><span>618 kcal</span></span>
             </label>
           </fieldset>
         </div>
         <div class="dashboard" aria-live="polite" aria-atomic="true">
-          <div class="dial">
-            <svg viewBox="0 0 220 220" width="220" height="220" aria-hidden="true">
-              <circle cx="110" cy="110" r="101"/>
-              <circle class="arc" cx="110" cy="110" r="101" pathLength="100" stroke-dasharray="100" stroke-dashoffset="48"/>
+          <div class="sky">
+            <svg class="hills" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M0 66C26 69 53 78 69 100H0Z" opacity=".16"/>
+              <path d="M100 58C79 60 42 75 26 100H100Z" opacity=".19"/>
             </svg>
-            <p>Logged<strong data-value="kcal">1,040</strong>of 2,000 kcal</p>
+            <div class="dial" style="--progress: .52">
+              <svg viewBox="0 0 314 163" width="314" height="163" aria-hidden="true">
+                <defs>
+                  <linearGradient id="moonlight" x2="0" y2="1">
+                    <stop stop-color="#fffdf0"/><stop offset="1" stop-color="#ffe8ac"/>
+                  </linearGradient>
+                  <path id="orbit" d="M36 144a121 121 0 0 1 242 0" pathLength="100"/>
+                </defs>
+                <g class="ticks"/>
+                <use href="#orbit" opacity=".12"/>
+                <use href="#orbit" class="arc" stroke-dasharray="100"/>
+                <g class="marker" stroke="none">
+                  <g class="sun">
+                    <circle cx="36" cy="144" r="17" fill="#e99a32" opacity=".2"/>
+                    <circle cx="36" cy="144" r="10" fill="#e99a32" stroke="#fffbed" stroke-width="3"/>
+                  </g>
+                  <g class="moon">
+                    <circle cx="36" cy="144" r="12" fill="#131b17"/>
+                    <circle cx="36" cy="144" r="9.5" fill="url(#moonlight)"/>
+                  </g>
+                </g>
+              </svg>
+              <p>Logged · kcal<strong data-value="kcal">1,040</strong></p>
+            </div>
+            <p class="balance"><span><b data-value="remaining">960</b> left</span><span>Goal 2,000</span></p>
           </div>
-          <p class="balance"><b data-value="remaining">960</b> kcal remaining</p>
           <dl>
             <div class="macro protein">
               <dt>Protein</dt>
@@ -120,7 +143,7 @@
               <dd aria-hidden="true" class="track"><span style="--fraction: 0.5538"></span></dd>
             </div>
             <div class="macro carbohydrate">
-              <dt>Carbohydrates</dt>
+              <dt>Carbs</dt>
               <dd><b data-value="carbohydrate">119</b> / 250 g</dd>
               <dd aria-hidden="true" class="track"><span style="--fraction: 0.4760"></span></dd>
             </div>

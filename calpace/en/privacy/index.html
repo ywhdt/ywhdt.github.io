@@ -12,7 +12,7 @@
   <link rel="icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="apple-touch-icon" href="/calpace/assets/app-icon.png?v=20261215">
   <link rel="stylesheet" href="/calpace/assets/design.css?v=20261213">
-  <link rel="stylesheet" href="/calpace/assets/site.css?v=20261213">
+  <link rel="stylesheet" href="/calpace/assets/site.css?v=20261217">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="CalPace">
   <meta property="og:url" content="https://ywhdt.github.io/calpace/en/privacy/">
@@ -52,45 +52,55 @@
         <a class="to-top" href="#top"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>Back to top</a>
       </aside>
       <article class="document">
-          <p>Updated December 15, 2026 by ZHANG WENTIAN.</p>
+          <p>Updated December 17, 2026 by ZHANG WENTIAN.</p>
         <section id="on-device">
           <h2>On-device data</h2>
-          <p>Meals, templates, plans, body information, drafts, conversations and assistant preferences stay on your device. No CalPace account is required. The app does not provide meal cloud sync, sell personal information or use it for advertising tracking.</p>
-          <p>Your API keys are stored in the system Keychain, outside meal and conversation files, and do not migrate through device backup. When using your own service, the key is sent only to that service to authenticate requests, not to a CalPace server. The provider may also process connection and usage metadata. Remove keys separately in assistant settings and never email them.</p>
+          <p>CalPace stores meals, templates, plans, body information, drafts, conversations and assistant preferences on your device. You don’t need a CalPace account. CalPace doesn’t sync meals to the cloud, sell personal information or use it for ad tracking.</p>
+          <p>Your API keys stay in the system Keychain, separate from meal and conversation files. They don’t transfer through a device backup. When you use your own service, only that provider receives the key to authenticate requests. CalPace servers don’t receive it. The provider may also process connection and usage metadata.</p>
+          <p>Clearing local data keeps your keys. You can <a href="#purchases">delete keys separately</a>. Never send keys by email.</p>
         </section>
         <section id="assistant">
           <h2>AI and sending permission</h2>
-          <p>CalPace uses Apple Intelligence by default when available. Apple processes requests using Private Cloud Compute (PCC). Starting with CalPace 1.1, you can connect your own Google (Gemini API) or OpenAI (API) service even on devices without Apple Intelligence. Before sending to each service for the first time, a separate confirmation shows the recipient, data and purpose and requests your explicit permission. Opening a conversation, adding a photo or switching services sends no assistant data. Permission can be revoked in Settings → Privacy policy. New data scope requires new permission. An unavailable service does not trigger forwarding to another provider.</p>
-          <p>Your submitted text, selected photos and relevant conversation context. For the task, the assistant may also read and send related meals and nutrients, templates, targets, saved body and activity information (including sex, age, height and weight), and dietary preferences.</p>
-          <p>To understand your request, estimate nutrition and carry out the record operations you request.</p>
-          <p>Web search is unavailable in CalPace when using Apple Intelligence. Services supporting search may use it for a task and process queries and related context. Packaged-food lookup sends only the product barcode to Open Food Facts, not photos.</p>
+          <p>CalPace uses Apple Intelligence by default when available. Apple processes requests using Private Cloud Compute (PCC). You can also connect your own Google (Gemini API) or OpenAI (API) service, even on a device without Apple Intelligence.</p>
+          <p>Before you first send data to each provider, a separate confirmation explains who will receive it, what you’ll share and why. CalPace sends data only with your explicit permission. Sharing additional types of data requires your permission again. You can revoke it at any time in Settings → Privacy policy.</p>
+          <p>Opening a chat, adding a photo or switching assistants does not send any data to a provider. Switching assistants doesn’t automatically forward earlier conversations or photos to the new provider. If a service is unavailable, CalPace won’t switch providers automatically.</p>
+          <p>The assistant uses the text and photos you send, along with relevant conversation history, to understand your request, estimate nutrition and make the changes you request. Depending on the task, it may also read and send related meals and nutrient records, templates, plans, saved body and activity information (including sex, age, height and weight), and dietary preferences.</p>
+          <p>CalPace doesn’t offer web search with Apple Intelligence. Providers that support search may use it for your request and process queries and related context. For barcode searches, see <a href="#food">Food lookup and sources</a>.</p>
         </section>
         <section id="providers">
           <h2>Providers and data protection</h2>
           <p>Apple states that Private Cloud Compute uses data only to fulfill your request. The data is not retained or accessible to Apple. These protections apply only to Private Cloud Compute.</p>
-          <p>Google (Gemini API): To use Gemini in CalPace, connect an API project with billing enabled. Google processes submitted data under its terms of service and may retain content for security checks.</p>
-          <p>OpenAI (API): OpenAI API content is not used for training by default unless you opt in. Safety logs may retain content, normally up to 30 days, with legal or safety exceptions. CalPace disables response storage; this does not mean zero retention.</p>
-          <p>CalPace sends requests directly to the service you select. It does not operate an AI request server or use submitted content for advertising tracking. Provider data protection and security rules apply to their processing as described above; your API account settings may affect retention or any sharing you choose to enable. When web search is used, Google may retain grounding prompts, context and outputs for 30 days for that feature. CalPace does not request provider-side response storage, but this does not eliminate provider safety logs or feature-specific retention.</p>
+          <p>To use Google’s Gemini API in CalPace, connect an API project with billing enabled. Google processes submitted data under its terms of service and may retain content for security checks.</p>
+          <p>By default, OpenAI does not use API content for training unless you opt in. Safety logs may retain content, normally up to 30 days, with legal or safety exceptions. CalPace disables response storage. This does not mean zero retention.</p>
+          <p>CalPace sends requests directly to the service you select. It does not operate an AI request server or use submitted content for advertising tracking. Provider data protection and security rules apply to their processing as described above. Your API account settings may affect retention or any sharing you choose to enable. When web search is used, Google may retain grounding prompts, context and outputs for 30 days for that feature. CalPace does not request provider-side response storage, but this does not eliminate provider safety logs or feature-specific retention.</p>
         </section>
         <section id="photos">
           <h2>Photos</h2>
-          <p>CalPace may request camera access to show a live preview when you open the camera, including when you add a photo in a chat. You can still choose photos from your library without granting camera access. CalPace reads only the photos you select. Adding a photo does not send it. CalPace removes metadata such as location before sending. In CalPace 1.1, this device keeps the current and previous chats with their attachments, including unsent photos and those awaiting a retry. Follow-ups may resend the most recent photos to the same service. Attachments are deleted when a chat is cleared or can no longer be restored.</p>
-          <p>Meal photos stay on this device and are deleted when you clear local data. The assistant receives a meal photo only if you attach it to a chat and send it. When logging a meal, the assistant may use one of the photos you send as a local cover for the draft and meal. You can remove or replace it when editing the meal.</p>
-          <p>In CalPace 1.0.1, your photo retention setting determines whether processed chat photos stay on your device. Unsent photos and those awaiting a retry stay on the device until sent or cleared.</p>
+          <p>CalPace may request camera access to show a live preview when you open the camera, including when you add a photo in a chat. You can still choose photos from your library without granting camera access. CalPace reads only the photos you select.</p>
+          <p>Adding a photo does not send it. CalPace removes metadata such as location before sending. Follow-up questions may send the most recent photos to the same provider again.</p>
+          <p>In CalPace 1.1 and later, this device keeps the current and previous chats with their attachments, including unsent photos and those awaiting a retry. Clearing a chat deletes its attachments. Attachments are also deleted when a chat can no longer be restored.</p>
+          <p>Meal covers stay on this device. The assistant may choose one of the photos you send as the cover for a draft and its saved meal. The assistant receives a meal photo only if you attach it to a chat and send it. You can replace or remove the cover when editing the meal. Clearing chats keeps the covers of saved meals. Clearing local data deletes them.</p>
+          <details>
+            <summary>How does CalPace 1.0.1 store chat photos?</summary>
+            <p>Your photo retention setting determines whether processed photos stay on the device. Unsent photos and those awaiting a retry stay until sent or cleared.</p>
+          </details>
         </section>
         <section id="food">
           <h2>Food lookup and sources</h2>
           <p>Offline food lookup does not send search terms. Reference data comes from USDA, Japan’s MEXT, Taiwan’s TFDA, ANSES Ciqual and UK CoFID. CalPace also provides labeled reference recipe estimates. The app displays sources, licenses, processing states and original nutrient definitions. Translated names do not alter nutrient values.</p>
-          <p>When the assistant looks up a packaged product, that lookup sends only its barcode to <a href="https://world.openfoodfacts.org/data">Open Food Facts</a>; images are not submitted to that lookup endpoint.</p>
+          <p>When the assistant looks up a packaged product, that lookup sends only its barcode to <a href="https://world.openfoodfacts.org/data">Open Food Facts</a>. This lookup does not send images.</p>
         </section>
         <section id="health">
           <h2>Apple Health</h2>
-          <p>With permission, meal nutrients are written to Apple Health, including later edits or deletion. Height and weight are read only when requested and authorized, and retained only when saved. Saved height or weight, including values obtained from Apple Health, may be sent to the selected AI service for a relevant request after its sending permission is granted. The app does not automatically upload your complete Health history. Turning off sync keeps Health data; cleanup removes only the samples CalPace wrote.</p>
+          <p>With permission, meal nutrients are written to Apple Health, including later edits or deletion. Height and weight are read only when requested and authorized, and retained only when saved. Saved height or weight, including values obtained from Apple Health, may be sent to the selected AI service for a relevant request after its sending permission is granted. The app does not automatically upload your complete Health history. Turning off sync keeps Health data. Cleanup removes only the samples CalPace wrote.</p>
         </section>
         <section id="purchases">
           <h2>Purchases and deletion</h2>
-          <p>Apple handles purchases and payment. CalPace verifies transactions and the original trial time locally to determine access. Restoration does not recover local meals or restart the trial.</p>
-          <p>In Settings → Privacy policy, you can revoke all assistant sending permission. This stops active requests; entries and saved API keys remain. Each service must request permission again before sending. Revoking permission or deleting local data cannot erase content already received by a provider; use the provider’s privacy contacts or account controls for retention and deletion requests. Settings also let you clear conversations or delete local data. Deletion cannot be undone; its scope is shown beforehand. Remove the selected provider’s key in AI assistant settings, or all saved assistant keys in Settings → Data management. These controls remain available in view-only mode.</p>
+          <p>Apple handles purchases and payments. CalPace verifies transactions and the original trial start time on your device to determine access. Restoring purchases won’t recover local meals or restart your trial.</p>
+          <p><strong>Revoke permission.</strong> In Settings → Privacy policy, you can revoke permission to send data to all assistants. This stops active requests and keeps local entries and keys. Each provider needs your permission again before you send anything else.</p>
+          <p><strong>Clear local records.</strong> In Settings → Data management, you can clear just your conversations and attachments or choose Clear local data. Both options keep your keys.</p>
+          <p><strong>Delete keys.</strong> Go to Settings → AI assistant to remove the selected provider’s key. Go to Settings → Data management to delete all assistant keys saved on this device. Deleting keys keeps your meals and conversations.</p>
+          <p>These controls remain available in view-only mode. You’ll see what will be deleted before you confirm. Deletion can’t be undone. Revoking permission or deleting local data can’t erase content a provider has already received. Use the provider’s account settings or privacy contact to request retention changes or deletion.</p>
         </section>
         <section id="feedback">
           <h2>Feedback and website</h2>
