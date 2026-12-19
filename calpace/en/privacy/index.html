@@ -52,7 +52,7 @@
         <a class="to-top" href="#top"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24"><path d="M12 20V4m-6 6 6-6 6 6"/></svg>Back to top</a>
       </aside>
       <article class="document">
-          <p>Updated December 19, 2026 by ZHANG WENTIAN.</p>
+          <p>Updated December 20, 2026 by ZHANG WENTIAN.</p>
         <section id="on-device">
           <h2>On-device data</h2>
           <p>CalPace stores meals, templates, plans, body information, drafts, conversations and assistant preferences on your device. You don’t need a CalPace account. CalPace doesn’t sync meals to the cloud, sell personal information or use it for ad tracking.</p>
@@ -66,7 +66,7 @@
           <p>Opening a chat, adding a photo or switching assistants does not send any data to a provider. Switching assistants doesn’t automatically forward earlier conversations or photos to the new provider. If a service is unavailable, CalPace won’t switch providers automatically.</p>
           <p>The assistant uses the text and photos you send, along with relevant conversation history, to understand your request, estimate nutrition and make the changes you request. Depending on the task, it may also read and send related meals and nutrient records, templates, plans, saved body and activity information (including sex, age, height and weight), and dietary preferences.</p>
           <p>CalPace doesn’t offer web search with Apple Intelligence. Providers that support search may use it for your request and process queries and related context. For barcode searches, see <a href="#food">Food lookup and sources</a>.</p>
-          <p>Starting with version 1.1.2, when you agree and send a message using a recommended Gemini or OpenAI model, CalPace checks its website for model and reasoning updates at most once every 24 hours. The check excludes API keys, chats, photos and health data. Our host, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>, logs your IP address for security. Updates apply to new chats. Manual logging, Apple Intelligence and custom models never trigger this check.</p>
+          <p>Starting with version 1.2, when you agree and send a message using a recommended Gemini or OpenAI model, CalPace checks its website for model and reasoning updates at most once every 24 hours. The check excludes API keys, chats, photos and health data. Our host, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>, logs your IP address for security. Updates apply to new chats. Manual logging, Apple Intelligence and custom models never trigger this check.</p>
         </section>
         <section id="providers">
           <h2>Providers and data protection</h2>
@@ -93,7 +93,9 @@
         </section>
         <section id="health">
           <h2>Apple Health</h2>
-          <p>With permission, meal nutrients are written to Apple Health, including later edits or deletion. Height and weight are read only when requested and authorized, and retained only when saved. Saved height or weight, including values obtained from Apple Health, may be sent to the selected AI service for a relevant request after its sending permission is granted. The app does not automatically upload your complete Health history. Turning off sync keeps Health data. Cleanup removes only the samples CalPace wrote.</p>
+          <p>You can enable reading and writing separately. With your permission, CalPace writes nutrients, meal type and time to Apple Health and syncs later edits and deletions. Names and portions are optional. Turning off writing keeps existing data. Cleanup only removes entries that CalPace can identify as written by this device.</p>
+          <p>Starting with version 1.2, “Show meals from other devices” reads only meals saved to Apple Health by CalPace on your other devices. Apple Health transfers the data according to your iCloud settings. CalPace keeps these meals in memory for display and daily totals. It does not copy them into the local meal database, write them back to Health or send them to the assistant. This feature does not sync photos, drafts or chats.</p>
+          <p>CalPace reads height and weight only when you ask and grant access. These measurements are kept only if you save them to your profile. Once you consent to sending data to the selected AI service, saved profile values may be included in relevant requests.</p>
         </section>
         <section id="purchases">
           <h2>Purchases and deletion</h2>
