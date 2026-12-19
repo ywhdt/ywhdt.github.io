@@ -55,7 +55,7 @@
           <p>Updated December 20, 2026 by ZHANG WENTIAN.</p>
         <section id="on-device">
           <h2>On-device data</h2>
-          <p>CalPace stores meals, templates, plans, body information, drafts, conversations and assistant preferences on your device. You don’t need a CalPace account. CalPace doesn’t sync meals to the cloud, sell personal information or use it for ad tracking.</p>
+          <p>CalPace stores meals, templates, plans, body information, drafts, conversations and assistant preferences on your device. No CalPace account is required. CalPace does not sell personal information or use it for ad tracking.</p>
           <p>Your API keys stay in the system Keychain, separate from meal and conversation files. They don’t transfer through a device backup. When you use your own service, only that provider receives the key to authenticate requests. CalPace servers don’t receive it. The provider may also process connection and usage metadata.</p>
           <p>Clearing local data keeps your keys. You can <a href="#purchases">delete keys separately</a>. Never send keys by email.</p>
         </section>
@@ -93,8 +93,9 @@
         </section>
         <section id="health">
           <h2>Apple Health</h2>
-          <p>You can enable reading and writing separately. With your permission, CalPace writes nutrients, meal type and time to Apple Health and syncs later edits and deletions. Names and portions are optional. Turning off writing keeps existing data. Cleanup only removes entries that CalPace can identify as written by this device.</p>
-          <p>Starting with version 1.2, “Show meals from other devices” reads only meals saved to Apple Health by CalPace on your other devices. Apple Health transfers the data according to your iCloud settings. CalPace keeps these meals in memory for display and daily totals. It does not copy them into the local meal database, write them back to Health or send them to the assistant. This feature does not sync photos, drafts or chats.</p>
+          <p>Starting with version 1.2, “Sync with Apple Health” lets CalPace read and write meal names, portions, dates, times, meal types and nutrients as permitted. CalPace reads only its own meal entries for the journal, daily totals and synced edits. Apple Health transfers them between devices according to your iCloud settings. This feature excludes photos, ingredient lists, drafts, templates and chats.</p>
+          <p>Upgrading preserves your previous settings. Enabling full sync does not automatically add past meals to Health. Turning off sync keeps existing data. Health cleanup removes only entries traced to this device.</p>
+          <p>Meals from other devices are held in memory. Edits return to the original device through Apple Health. Deletion requests require confirmation on the original device. The assistant cannot directly read these meals. With your consent, relevant requests to your chosen service may include copies you save locally and changes synced to an original meal.</p>
           <p>CalPace reads height and weight only when you ask and grant access. These measurements are kept only if you save them to your profile. Once you consent to sending data to the selected AI service, saved profile values may be included in relevant requests.</p>
         </section>
         <section id="purchases">

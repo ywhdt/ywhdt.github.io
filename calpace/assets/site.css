@@ -297,6 +297,8 @@ fieldset input:focus-visible + span { border-radius: 16px; }
 }
 .templates-tool { background: var(--linen); }
 .health-tool { background: var(--dew); }
+.tool .screen.health img { aspect-ratio: 804 / 616; object-fit: cover; object-position: center 26%; }
+.tool .screen.health:lang(en) img { object-position: center 21%; }
 .tool > .icon { width: 32px; height: 32px; margin-bottom: 24px; stroke-width: 1.5; }
 .tool h3 { margin-bottom: 12px; }
 .tool p { line-height: 1.72; margin-bottom: 34px; }
