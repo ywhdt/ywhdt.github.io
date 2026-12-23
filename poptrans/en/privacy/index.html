@@ -24,7 +24,7 @@
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="PopTrans — Selection translation">
   <meta property="article:published_time" content="2026-08-25">
-  <meta property="article:modified_time" content="2026-12-20">
+  <meta property="article:modified_time" content="2026-12-23">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PopTrans Privacy Policy">
   <meta name="twitter:description" content="How PopTrans handles local data, AI provider requests, device features, and purchases.">
@@ -55,7 +55,7 @@
       <h1>PopTrans Privacy Policy</h1>
       <dl class="metadata-list">
         <dt>Effective date</dt>
-        <dd><time datetime="2026-12-20">December 20, 2026</time></dd>
+        <dd><time datetime="2026-12-23">December 23, 2026</time></dd>
         <dt>Operator</dt>
         <dd>ZHANG WENTIAN</dd>
         <dt>Email</dt>
@@ -66,14 +66,16 @@
     <article class="document-card">
       <section aria-labelledby="local-title">
         <h2 id="local-title">1. Local data</h2>
-        <p>Settings, prompt templates, and translation history stay on your device. API keys use secure system storage, not ordinary settings, history, or diagnostic logs. Prompt previews do not create history entries.</p>
+        <p>Settings, templates, and translation history stay on this device. You can turn off history or set an entry limit. Previews and follow-ups are excluded from history and exports. API keys are stored in the system Keychain and excluded from ordinary settings, history, and diagnostic logs.</p>
+        <p>On phones and tablets, the app and translation extension share settings, templates, history, service permissions, and a temporary access record on the same device. Both use the system Keychain for service keys. PopTrans does not sync this data across devices.</p>
         <p>PopTrans has no ads, trackers, or developer analytics service. No developer server receives your translation content or keys.</p>
       </section>
 
       <section aria-labelledby="provider-title">
         <h2 id="provider-title">2. Cloud requests</h2>
         <p>Text, languages, and prompts are sent only when you request it and permit the selected service to receive data. The default is Apple Private Cloud Compute, without a third-party API key. Apple states that PCC does not retain request content or results and Apple cannot access them. Limited metadata, such as request size and duration, may be collected without content or account linkage.</p>
-        <p>You may instead select OpenAI or Gemini using your own API key. Requests go directly to that service with text, prompts, and model settings. It may also receive your IP address, approximate region, account, and usage information. Use and retention depend on its policy, plan, and account settings; processing may occur in other countries or regions.</p>
+        <p>When you send a follow-up, the same service receives the source text, languages, your question, an excerpt of the initial answer, and up to three recent exchanges. PopTrans keeps follow-ups only in the current reading session. Choosing a suggestion only fills in a draft.</p>
+        <p>You may instead select OpenAI or Gemini using your own API key. Requests go directly to that service with text, prompts, and model settings. It may also receive your IP address, approximate region, account, and usage information. Use and retention depend on its policy, plan, and account settings. Processing may occur in other countries or regions.</p>
         <p>With your permission, PopTrans checks for model updates when you translate with a recommended OpenAI or Gemini model, at most once every 24 hours. The check excludes your text, prompts, API keys and account identifiers. Our site host, <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a>, logs IP addresses for security. Private Cloud Compute and custom models do not trigger this check.</p>
         <p>Network requests use encrypted connections. Services receiving data must provide protection equivalent to this policy and applicable requirements. You must also meet the service’s age requirements.</p>
         <ul>
@@ -89,14 +91,14 @@
 
       <section aria-labelledby="device-title">
         <h2 id="device-title">3. Device features</h2>
-        <p>Selection translation receives only text supplied by the source app through system Services. PopTrans does not request Accessibility permission, read other apps’ interfaces, simulate copying, or monitor global keystrokes.</p>
+        <p>For selection translation, PopTrans receives only the text you send through system Services or the translation extension. It does not request Accessibility permission, inspect other apps’ interfaces, simulate copying, or monitor global keystrokes.</p>
         <p>Source-text speech runs on your device without sending text or audio to AI providers.</p>
       </section>
 
       <section aria-labelledby="purchase-title">
         <h2 id="purchase-title">4. Purchases and deletion</h2>
         <p>Apple handles App Store transactions for free trials, Full purchases, and restores. PopTrans verifies transactions on your device and measures the trial from the original purchase date. Trials started locally in earlier versions keep their original start date. The operator does not receive payment card information.</p>
-        <p>Local data remains until you delete history, reset settings, or remove the corresponding storage. You can remove keys separately in the app; uninstalling alone may not remove system-stored credentials.</p>
+        <p>History entries remain until you delete them or the entry limit removes them. You can remove keys separately in the app. Uninstalling the app may leave credentials stored by the system.</p>
         <p>For cloud data deletion, use the selected service’s account controls or contact it directly. The operator cannot access or delete that data on your behalf.</p>
       </section>
     </article>
