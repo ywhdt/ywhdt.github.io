@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Translate selected text, see examples, and ask follow-up questions as you read.">
-  <meta name="theme-color" content="#3e58ed" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e101b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191e" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://ywhdt.github.io/poptrans/en/">
   <link rel="icon" type="image/png" href="/poptrans/assets/app-icon-128.png">
-  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20260825">
+  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20261226">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/poptrans/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/poptrans/en/">
   <link rel="alternate" hreflang="x-default" href="https://ywhdt.github.io/poptrans/">
@@ -34,12 +34,11 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="/poptrans/en/" aria-label="PopTrans home">
+      <a class="brand" href="/poptrans/en/" aria-current="page" aria-label="PopTrans home">
         <img src="/poptrans/assets/app-icon-128.png" alt="" width="34" height="34">
         <span>PopTrans</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="/poptrans/en/" aria-current="page">Home</a>
         <a href="/poptrans/en/support/">Support</a>
         <a href="/poptrans/en/privacy/">Privacy</a>
         <a href="/poptrans/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
@@ -47,42 +46,56 @@
     </div>
   </header>
 
-  <main id="main" class="page-shell">
+  <main id="main" class="landing">
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow">PopTrans</p>
-        <h1 id="hero-title">Translate <span class="gradient-text">as you read.</span></h1>
-        <p class="hero-copy">Select text in a compatible app or type in the Workbench. Read the translation and ask about anything that’s still unclear.</p>
-        <div class="actions">
-          <a class="button button-primary" href="/poptrans/en/support/">Support</a>
-          <a class="button button-secondary" href="/poptrans/en/privacy/">Privacy Policy</a>
+        <h1 id="hero-title">Translate <span>as you read.</span></h1>
+        <p class="hero-copy">Read the translation and ask about a phrase without leaving the page.</p>
+        <a class="download" href="https://apps.apple.com/app/id6800241087">
+          <img src="/poptrans/assets/app-store-en-us.svg" height="48" alt="Download PopTrans on the App Store">
+        </a>
+        <p class="trial">14-day free trial · One-time purchase</p>
+      </div>
+      <article class="sample" aria-labelledby="sample-title">
+        <p id="sample-title" class="sample-label">Reading sample</p>
+        <div class="passage" lang="es">
+          <p>Todo empezó con una página al día.</p>
+          <mark>Los pequeños pasos crean cambios duraderos.</mark>
         </div>
-      </div>
-      <div class="hero-mark" aria-hidden="true">
-        <img class="app-icon-large" src="/poptrans/assets/app-icon.png" alt="" width="1024" height="1024">
-      </div>
+        <div class="bubble">
+          <header><strong>Language Study</strong><span>English</span></header>
+          <p class="translation">Small steps create lasting change.</p>
+          <p>Duraderos means lasting over time.</p>
+          <details>
+            <summary>
+              <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 3.5h12a2 2 0 012 2v7a2 2 0 01-2 2H9L5 18v-3.5H4a2 2 0 01-2-2v-7a2 2 0 012-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+              Why not permanent?
+            </summary>
+            <p>Lasting means the change continues for a long time. Permanent goes further and suggests it will never be reversed.</p>
+          </details>
+        </div>
+      </article>
     </section>
 
-    <section class="section" aria-labelledby="features-title">
-      <div class="section-heading">
-        <h2 id="features-title">Simple and direct</h2>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <h3>Ask about a phrase</h3>
-          <p>Why this word? Ask below the translation, or edit a suggested question before sending.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Choose a template</h3>
-          <p>Get a quick translation, study expressions with examples, or save your own instructions.</p>
-        </article>
-        <article class="feature-card">
-          <h3>Control your history</h3>
-          <p>Keep translations on this device, delete them, or turn off history. Follow-ups stay in the current session.</p>
-        </article>
+    <div class="highlights">
+      <div class="features">
+        <section>
+          <h2>Start with a selection</h2>
+          <p>Select text in a compatible app or type it into the Workbench.</p>
+        </section>
+        <section>
+          <h2>Choose how to read</h2>
+          <p>Get a quick translation, study examples, or save your own instructions as a template.</p>
+        </section>
+        <section>
+          <h2>Revisit a translation</h2>
+          <p>Keep history on this device, delete it, or turn it off. Follow-ups stay in the current session.</p>
+        </section>
       </div>
       <p class="site-note">The default service needs no third-party key. Device, language, region, and usage limits apply. Trial and Full do not raise service limits or include third-party API credits.</p>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">

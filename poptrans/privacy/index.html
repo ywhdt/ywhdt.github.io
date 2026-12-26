@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="PopTrans 隐私政策：本地数据、AI 服务请求、设备功能与购买处理。">
-  <meta name="theme-color" content="#3e58ed" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e101b" media="(prefers-color-scheme: dark)">
+  <meta name="description" content="PopTrans 隐私政策：本地数据、可选的 iCloud 模板同步、AI 服务请求与购买。">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191e" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://ywhdt.github.io/poptrans/privacy/">
   <link rel="icon" type="image/png" href="/poptrans/assets/app-icon-128.png">
-  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20260825">
+  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20261226">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/poptrans/privacy/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/poptrans/en/privacy/">
   <link rel="alternate" hreflang="x-default" href="https://ywhdt.github.io/poptrans/privacy/">
@@ -17,17 +17,17 @@
   <meta property="og:locale" content="zh_CN">
   <meta property="og:locale:alternate" content="en_US">
   <meta property="og:title" content="PopTrans 隐私政策">
-  <meta property="og:description" content="本地数据、AI 服务请求、设备功能与购买处理。">
+  <meta property="og:description" content="本地数据、可选的 iCloud 模板同步、AI 服务请求与购买。">
   <meta property="og:url" content="https://ywhdt.github.io/poptrans/privacy/">
   <meta property="og:image" content="https://ywhdt.github.io/poptrans/assets/og.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="PopTrans — 划词翻译">
   <meta property="article:published_time" content="2026-08-25">
-  <meta property="article:modified_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-26">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="PopTrans 隐私政策">
-  <meta name="twitter:description" content="本地数据、AI 服务请求、设备功能与购买处理。">
+  <meta name="twitter:description" content="本地数据、可选的 iCloud 模板同步、AI 服务请求与购买。">
   <meta name="twitter:image" content="https://ywhdt.github.io/poptrans/assets/og.png">
   <meta name="twitter:image:alt" content="PopTrans — 划词翻译">
   <title>PopTrans 隐私政策</title>
@@ -41,7 +41,6 @@
         <span>PopTrans</span>
       </a>
       <nav class="site-nav" aria-label="主要导航">
-        <a href="/poptrans/">首页</a>
         <a href="/poptrans/support/">支持</a>
         <a href="/poptrans/privacy/" aria-current="page">隐私</a>
         <a href="/poptrans/en/privacy/" hreflang="en" lang="en">English</a>
@@ -49,13 +48,12 @@
     </div>
   </header>
 
-  <main id="main" class="page-shell">
+  <main id="main" class="document">
     <header class="page-intro">
-      <p class="eyebrow">隐私</p>
       <h1>PopTrans 隐私政策</h1>
       <dl class="metadata-list">
         <dt>生效日期</dt>
-        <dd><time datetime="2026-12-23">2026 年 12 月 23 日</time></dd>
+        <dd><time datetime="2026-12-26">2026 年 12 月 26 日</time></dd>
         <dt>经营者</dt>
         <dd>ZHANG WENTIAN</dd>
         <dt>邮箱</dt>
@@ -65,16 +63,17 @@
 
     <article class="document-card">
       <section aria-labelledby="local-title">
-        <h2 id="local-title">1. 本地数据</h2>
+        <h2 id="local-title">1. 本地数据与模板</h2>
         <p>设置、模板和翻译历史保存在本机。你可以关闭历史保存，或设置保留条数。模板预览和追问不写入历史或导出文件。API 密钥保存在系统钥匙串中，不写入普通设置、历史或诊断日志。</p>
-        <p>在手机和平板上，应用和翻译扩展在同一设备上共享设置、模板、历史、发送许可和临时权益记录，并通过系统钥匙串使用相应服务的密钥。PopTrans 不在设备之间同步这些数据。</p>
+        <p>在手机和平板上，应用和翻译扩展在同一设备上共享设置、模板、历史、发送许可和临时权益记录，并通过系统钥匙串使用相应服务的密钥。</p>
+        <p>在支持此功能的版本中，iCloud 同步在每台设备上默认关闭。开启后，仅自建模板的标识、名称和提示词通过你的私人 iCloud 数据库同步。编辑和删除会同步到其他已开启此功能的设备。关闭同步会保留本机和 iCloud 中的已有副本。要从 iCloud 移除模板，请在开启同步时删除模板并等待同步完成。历史、追问、密钥、默认模板选择和其他设置不参与同步。</p>
         <p>PopTrans 无广告、跟踪器或开发者分析服务，也不通过开发者服务器接收你的翻译内容或密钥。</p>
       </section>
 
       <section aria-labelledby="provider-title">
         <h2 id="provider-title">2. 云端请求</h2>
-        <p>只有你主动发起请求并允许当前服务接收数据时，文本、语言及提示词才会发送到云端。默认使用 Apple Private Cloud Compute，无需第三方 API 密钥。据 Apple 说明，PCC 不保留请求内容或结果，Apple 也无法访问这些内容。Apple 可能收集请求大小、处理时长等有限信息，其中不含请求或结果的内容，也不与账号关联。</p>
-        <p>当你发送追问时，同一服务会收到原文、语言、本次问题、首轮回答节选和最近最多三轮问答。追问只保留在当前阅读会话。点选建议问题只会填入草稿。</p>
+        <p>只有你主动发起请求并允许当前 AI 服务接收数据时，PopTrans 才会向该服务发送文本、语言和提示词。默认使用 Apple Private Cloud Compute，无需第三方 API 密钥。据 Apple 说明，PCC 不保留请求内容或结果，Apple 也无法访问这些内容。Apple 可能收集请求大小、处理时长等有限信息，其中不含请求或结果的内容，也不与账号关联。</p>
+        <p>当你发送追问时，同一服务会收到原文、语言、本次问题及引用的文字、首轮回答节选和最近最多三轮问答。追问只保留在当前阅读会话。选择引用或建议问题只会填入草稿。</p>
         <p>你也可以选择 OpenAI 或 Gemini，使用自己的 API 密钥。请求直接发往所选服务，包含文本、提示词和模型设置。服务商还可能收到 IP 地址、大致地区、账号及用量信息。数据使用和保留方式取决于其政策、套餐及账号设置，处理地点可能在其他国家或地区。</p>
         <p>使用 OpenAI 或 Gemini 的推荐模型翻译时，经你同意，PopTrans 会向官网查询模型更新，每 24 小时最多一次。查询不含原文、提示词、API 密钥或账号标识。网站托管方 <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub Pages</a> 会出于安全目的记录 IP 地址。使用 PCC 或自定义模型时不查询。</p>
         <p>网络请求采用加密连接。数据接收方须提供与本政策及适用规则相同或等同的数据保护。使用云端服务时，也须符合其年龄要求。</p>
@@ -99,7 +98,7 @@
         <h2 id="purchase-title">4. 购买与删除</h2>
         <p>通过 App Store 领取免费试用、购买完整版或恢复购买时，Apple 负责处理交易。PopTrans 在设备上核验交易，并根据首次领取时间计算试用期限。旧版已开始的本机试用沿用原有记录。经营者不接收支付卡信息。</p>
         <p>历史保留到你主动删除或因条数上限被移除。你可以在应用内单独删除密钥。仅移除应用不一定会删除系统保存的凭据。</p>
-        <p>云端数据的删除需通过所选服务的账号控制或联系服务商处理，经营者无法代为访问或删除。</p>
+        <p>AI 服务端数据的删除需通过所选服务的账号控制或联系服务商处理，经营者无法代为访问或删除。</p>
       </section>
     </article>
   </main>

@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="选中文字，查看译文和例句，或围绕原文继续追问。">
-  <meta name="theme-color" content="#3e58ed" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e101b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191e" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://ywhdt.github.io/poptrans/">
   <link rel="icon" type="image/png" href="/poptrans/assets/app-icon-128.png">
-  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20260825">
+  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20261226">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/poptrans/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/poptrans/en/">
   <link rel="alternate" hreflang="x-default" href="https://ywhdt.github.io/poptrans/">
@@ -34,12 +34,11 @@
   <a class="skip-link" href="#main">跳到主要内容</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="/poptrans/" aria-label="PopTrans 首页">
+      <a class="brand" href="/poptrans/" aria-current="page" aria-label="PopTrans 首页">
         <img src="/poptrans/assets/app-icon-128.png" alt="" width="34" height="34">
         <span>PopTrans</span>
       </a>
       <nav class="site-nav" aria-label="主要导航">
-        <a href="/poptrans/" aria-current="page">首页</a>
         <a href="/poptrans/support/">支持</a>
         <a href="/poptrans/privacy/">隐私</a>
         <a href="/poptrans/en/" hreflang="en" lang="en">English</a>
@@ -47,42 +46,56 @@
     </div>
   </header>
 
-  <main id="main" class="page-shell">
+  <main id="main" class="landing">
     <section class="hero" aria-labelledby="hero-title">
       <div>
-        <p class="eyebrow">PopTrans</p>
-        <h1 id="hero-title">选中文字，<span class="gradient-text">就地翻译。</span></h1>
-        <p class="hero-copy">在支持的应用中选中文字，或在工作台直接输入。看完译文，遇到不懂的地方还能接着问。</p>
-        <div class="actions">
-          <a class="button button-primary" href="/poptrans/support/">获取支持</a>
-          <a class="button button-secondary" href="/poptrans/privacy/">隐私政策</a>
+        <h1 id="hero-title">选中文字，<span>就地翻译。</span></h1>
+        <p class="hero-copy">看译文，读例句。遇到不懂的表达，就在原文旁接着问。</p>
+        <a class="download" href="https://apps.apple.com/app/id6800241087">
+          <img src="/poptrans/assets/app-store-zh-cn.svg" height="48" alt="在 App Store 下载 PopTrans">
+        </a>
+        <p class="trial">免费试用 14 天 · 一次购买</p>
+      </div>
+      <article class="sample" aria-labelledby="sample-title">
+        <p id="sample-title" class="sample-label">阅读示例</p>
+        <div class="passage" lang="en">
+          <p>It started with a page a day.</p>
+          <mark>Small steps create lasting change.</mark>
         </div>
-      </div>
-      <div class="hero-mark" aria-hidden="true">
-        <img class="app-icon-large" src="/poptrans/assets/app-icon.png" alt="" width="1024" height="1024">
-      </div>
+        <div class="bubble">
+          <header><strong>语言学习</strong><span>简体中文</span></header>
+          <p class="translation">小步前行，成就持久改变。</p>
+          <p>lasting change 指能长期保持的改变。</p>
+          <details>
+            <summary>
+              <svg width="17" height="17" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M4 3.5h12a2 2 0 012 2v7a2 2 0 01-2 2H9L5 18v-3.5H4a2 2 0 01-2-2v-7a2 2 0 012-2Z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+              </svg>
+              为什么不用 permanent？
+            </summary>
+            <p>lasting 强调持续很久，permanent 则更接近「永久」。这里说的是习惯带来的长期影响。</p>
+          </details>
+        </div>
+      </article>
     </section>
 
-    <section class="section" aria-labelledby="features-title">
-      <div class="section-heading">
-        <h2 id="features-title">简单、直接</h2>
-      </div>
-      <div class="feature-grid">
-        <article class="feature-card">
-          <h3>边读边问</h3>
-          <p>一个词为什么这样用？在译文下方直接问，或修改建议问题再发送。</p>
-        </article>
-        <article class="feature-card">
-          <h3>选用适合的模板</h3>
-          <p>快速看译文，结合例句学表达，或写下自己的要求并保存为模板。</p>
-        </article>
-        <article class="feature-card">
-          <h3>自己管理历史</h3>
-          <p>翻译历史保存在本机，可关闭保存或删除记录。追问只留在当前会话。</p>
-        </article>
+    <div class="highlights">
+      <div class="features">
+        <section>
+          <h2>从选文开始</h2>
+          <p>在支持的应用中选一段文字，或打开工作台直接输入。</p>
+        </section>
+        <section>
+          <h2>换种读法</h2>
+          <p>只看译文、结合例句学表达，或把自己的要求保存为模板。</p>
+        </section>
+        <section>
+          <h2>随时回看</h2>
+          <p>历史保存在本机，可关闭或删除。追问只留在当前会话。</p>
+        </section>
       </div>
       <p class="site-note">默认服务无需第三方密钥，受设备、语言、地区和用量限制。试用和购买均不增加服务限额，也不包含第三方额度。</p>
-    </section>
+    </div>
   </main>
 
   <footer class="site-footer">

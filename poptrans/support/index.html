@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PopTrans 支持、常见问题和联系方式。">
-  <meta name="theme-color" content="#3e58ed" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e101b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191e" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://ywhdt.github.io/poptrans/support/">
   <link rel="icon" type="image/png" href="/poptrans/assets/app-icon-128.png">
-  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20260825">
+  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20261226">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/poptrans/support/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/poptrans/en/support/">
   <link rel="alternate" hreflang="x-default" href="https://ywhdt.github.io/poptrans/support/">
@@ -39,7 +39,6 @@
         <span>PopTrans</span>
       </a>
       <nav class="site-nav" aria-label="主要导航">
-        <a href="/poptrans/">首页</a>
         <a href="/poptrans/support/" aria-current="page">支持</a>
         <a href="/poptrans/privacy/">隐私</a>
         <a href="/poptrans/en/support/" hreflang="en" lang="en">English</a>
@@ -47,13 +46,62 @@
     </div>
   </header>
 
-  <main id="main" class="page-shell">
+  <main id="main" class="document">
     <header class="page-intro">
-      <p class="eyebrow">帮助与联系</p>
       <h1>PopTrans 支持</h1>
     </header>
 
     <article class="document-card">
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title">常见问题</h2>
+
+        <details>
+          <summary>需要 API 密钥吗？</summary>
+          <p>默认无需密钥。请先在应用设置里确认设备已启用 Apple 智能，语言和地区受支持，且设备已联网。只有可选的第三方服务需要自己的密钥。</p>
+        </details>
+
+        <details>
+          <summary>怎样翻译选中的文字？</summary>
+          <p>在电脑上，选中文字后，从「服务」菜单选择「使用 PopTrans 翻译」，或使用系统服务快捷键。默认是 ⇧⌘X。</p>
+          <p>在手机或平板上，前往「设置 → App → 默认 App → 翻译」，选择 PopTrans。在支持的应用中选中文字，轻点「翻译」。</p>
+          <p>如果来源应用没有相应入口，可以直接在工作台粘贴文字。若弹窗提示需要验证使用资格，请先打开 PopTrans，再重新选文。</p>
+        </details>
+
+        <details>
+          <summary>怎样追问？</summary>
+          <p>在译文下方输入问题，或点一下建议问题。若选中文本后菜单中有「引用追问」，可把这段话带入草稿，确认后再发送。更换原文、切换模板或关闭弹窗后，本次追问结束。</p>
+        </details>
+
+        <details>
+          <summary>怎样跨设备同步自建模板？</summary>
+          <p>在支持同步的版本中，用同一 iCloud 账号登录各台设备，分别在 PopTrans 的「设置 → 数据与隐私」中开启「用 iCloud 同步自建模板」。在另一台设备上打开 PopTrans，或点「立即同步」。</p>
+          <p>默认模板的选择和历史记录各自保留。合并后超过六份模板时，同步会暂停，整理后即可重试。</p>
+        </details>
+
+        <details>
+          <summary>如何固定模型？</summary>
+          <p>在设置中选择 OpenAI 或 Gemini，关闭「跟随推荐模型」即可固定当前型号，也可以填入新型号并保存。不同型号的费用可能不同。</p>
+        </details>
+
+        <details>
+          <summary>为什么无法翻译？</summary>
+          <p>请检查网络、服务状态、发送许可和试用或购买状态。购买完整版不会增加云端额度。使用自己的密钥时，请向相应服务商核实额度或账单。</p>
+        </details>
+
+        <details>
+          <summary>换设备后如何恢复？</summary>
+          <p>使用领取试用或购买时的 App Store 账户，在「设置 → 完整版」点「恢复购买」。恢复不会重置试用。旧版本仅保存在本机的试用记录无法跨设备恢复。</p>
+        </details>
+
+        <details>
+          <summary>怎样删除数据？</summary>
+          <p>可以在应用中删除历史记录或单独移除密钥。卸载应用不一定会删除系统钥匙串中的密钥。</p>
+          <p>要从 iCloud 移除模板，请在开启同步时删除模板并等待同步完成。仅关闭同步会保留已有副本。</p>
+        </details>
+
+        <p>有关数据处理方式，请查看 <a href="/poptrans/privacy/">PopTrans 隐私政策</a>。</p>
+      </section>
+
       <section aria-labelledby="contact-title">
         <h2 id="contact-title">联系方式</h2>
         <dl class="metadata-list">
@@ -62,9 +110,6 @@
           <dt>邮箱</dt>
           <dd><a href="mailto:wentianzh.apps@outlook.com">wentianzh.apps@outlook.com</a></dd>
         </dl>
-        <div class="actions">
-          <a class="button button-primary" href="mailto:wentianzh.apps@outlook.com?subject=PopTrans%20Support">发送邮件</a>
-        </div>
       </section>
 
       <section aria-labelledby="report-title">
@@ -77,35 +122,6 @@
         <div class="callout">
           <p>请勿发送 API 密钥、机密内容或个人信息。</p>
         </div>
-      </section>
-
-      <section aria-labelledby="faq-title">
-        <h2 id="faq-title">常见问题</h2>
-
-        <h3>需要 API 密钥吗？</h3>
-        <p>默认无需密钥。请先在应用设置里确认设备已启用 Apple 智能，语言和地区受支持，且设备已联网。只有可选的第三方服务需要自己的密钥。</p>
-
-        <h3>怎样翻译选中的文字？</h3>
-        <p>在电脑上，选中文字后，从「服务」菜单选择「使用 PopTrans 翻译」，或使用系统服务快捷键。默认是 ⇧⌘X。</p>
-        <p>在手机或平板上，前往「设置 → App → 默认 App → 翻译」，选择 PopTrans。在支持的应用中选中文字，轻点「翻译」。</p>
-        <p>如果来源应用没有相应入口，可以直接在工作台粘贴文字。若弹窗提示需要验证使用资格，请先打开 PopTrans，再重新选文。</p>
-
-        <h3>怎样追问？</h3>
-        <p>在译文下方输入问题，或点一下建议问题，确认后发送。更换原文、切换模板或关闭弹窗后，本次追问结束。</p>
-
-        <h3>如何固定模型？</h3>
-        <p>在设置中选择 OpenAI 或 Gemini，关闭「跟随推荐模型」即可固定当前型号，也可以填入新型号并保存。不同型号的费用可能不同。</p>
-
-        <h3>为什么无法翻译？</h3>
-        <p>请检查网络、服务状态、发送许可和试用或购买状态。购买完整版不会增加云端额度。使用自己的密钥时，请向相应服务商核实额度或账单。</p>
-
-        <h3>换设备后如何恢复？</h3>
-        <p>使用领取试用或购买时的 App Store 账户，在「设置 → 完整版」点「恢复购买」。恢复不会重置试用。旧版本仅保存在本机的试用记录无法跨设备恢复。</p>
-
-        <h3>怎样删除数据？</h3>
-        <p>可以在应用中删除历史记录或单独移除密钥。卸载应用不一定会删除系统钥匙串中的密钥。</p>
-
-        <p>有关数据处理方式，请查看 <a href="/poptrans/privacy/">PopTrans 隐私政策</a>。</p>
       </section>
     </article>
   </main>

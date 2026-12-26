@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="PopTrans support, common questions, and contact information.">
-  <meta name="theme-color" content="#3e58ed" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0e101b" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#18191e" media="(prefers-color-scheme: dark)">
   <link rel="canonical" href="https://ywhdt.github.io/poptrans/en/support/">
   <link rel="icon" type="image/png" href="/poptrans/assets/app-icon-128.png">
-  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20260825">
+  <link rel="stylesheet" href="/poptrans/assets/site.css?v=20261226">
   <link rel="alternate" hreflang="zh-Hans" href="https://ywhdt.github.io/poptrans/support/">
   <link rel="alternate" hreflang="en" href="https://ywhdt.github.io/poptrans/en/support/">
   <link rel="alternate" hreflang="x-default" href="https://ywhdt.github.io/poptrans/support/">
@@ -39,7 +39,6 @@
         <span>PopTrans</span>
       </a>
       <nav class="site-nav" aria-label="Main navigation">
-        <a href="/poptrans/en/">Home</a>
         <a href="/poptrans/en/support/" aria-current="page">Support</a>
         <a href="/poptrans/en/privacy/">Privacy</a>
         <a href="/poptrans/support/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
@@ -47,13 +46,62 @@
     </div>
   </header>
 
-  <main id="main" class="page-shell">
+  <main id="main" class="document">
     <header class="page-intro">
-      <p class="eyebrow">Support</p>
       <h1>PopTrans Support</h1>
     </header>
 
     <article class="document-card">
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently asked questions</h2>
+
+        <details>
+          <summary>Do I need an API key?</summary>
+          <p>The default service needs no key. Check that Apple Intelligence is enabled, your language and region are supported, and you’re online. Only optional third-party services need your own key.</p>
+        </details>
+
+        <details>
+          <summary>How do I translate selected text?</summary>
+          <p>On a computer, select text and choose Services → Translate with PopTrans, or use the system shortcut. The default is ⇧⌘X.</p>
+          <p>On a phone or tablet, go to Settings → Apps → Default Apps → Translation and choose PopTrans. Select text in a compatible app and tap Translate.</p>
+          <p>If your app has no translation menu, paste the text in the Workbench. If the panel asks you to refresh access, open PopTrans and select the text again.</p>
+        </details>
+
+        <details>
+          <summary>How do I ask a follow-up?</summary>
+          <p>Type a question below the translation or edit a suggestion. If “Ask about selection” appears when you select text in an answer, choose it to include a quote. Send when ready. Changing the source or template, or closing the panel, ends the conversation.</p>
+        </details>
+
+        <details>
+          <summary>How do I sync my templates?</summary>
+          <p>In versions that support sync, sign in to the same iCloud account on each device. In PopTrans, open Settings → Data &amp; Privacy and turn on “Sync custom templates with iCloud”. Open PopTrans on the other device or tap “Sync now”.</p>
+          <p>Only custom templates sync. Your default template and history stay on each device. If merging would exceed six templates, sync pauses until you make room.</p>
+        </details>
+
+        <details>
+          <summary>How do I keep a particular model?</summary>
+          <p>In Settings, select OpenAI or Gemini and turn off “Use recommended model” to keep the current model. You can also enter another model ID and save it. Prices may vary by model.</p>
+        </details>
+
+        <details>
+          <summary>Why did translation fail?</summary>
+          <p>Check your connection, service status, sharing permission, and access in Settings. Full does not increase service limits. If you use your own key, check your quota or billing with the provider.</p>
+        </details>
+
+        <details>
+          <summary>How do I restore access on another device?</summary>
+          <p>Use the App Store account that started the trial or purchased Full. Open Settings → Full Version → Restore Purchases. Restoring does not restart a trial. Older device-only trials cannot be restored on another device.</p>
+        </details>
+
+        <details>
+          <summary>How do I remove data?</summary>
+          <p>You can delete history and remove keys separately in the app. Uninstalling the app may leave keys in the system Keychain.</p>
+          <p>To remove a template from iCloud, delete it in PopTrans while sync is on and wait for sync to finish. Turning sync off keeps existing copies.</p>
+        </details>
+
+        <p>For details about data handling, read the <a href="/poptrans/en/privacy/">PopTrans Privacy Policy</a>.</p>
+      </section>
+
       <section aria-labelledby="contact-title">
         <h2 id="contact-title">Contact</h2>
         <dl class="metadata-list">
@@ -62,9 +110,6 @@
           <dt>Email</dt>
           <dd><a href="mailto:wentianzh.apps@outlook.com">wentianzh.apps@outlook.com</a></dd>
         </dl>
-        <div class="actions">
-          <a class="button button-primary" href="mailto:wentianzh.apps@outlook.com?subject=PopTrans%20Support">Email support</a>
-        </div>
       </section>
 
       <section aria-labelledby="report-title">
@@ -77,35 +122,6 @@
         <div class="callout">
           <p>Do not send API keys, confidential content, or personal information.</p>
         </div>
-      </section>
-
-      <section aria-labelledby="faq-title">
-        <h2 id="faq-title">Frequently asked questions</h2>
-
-        <h3>Do I need an API key?</h3>
-        <p>The default service needs no key. Check that Apple Intelligence is enabled, your language and region are supported, and you’re online. Only optional third-party services need your own key.</p>
-
-        <h3>How do I translate selected text?</h3>
-        <p>On a computer, select text and choose Services → Translate with PopTrans, or use the system shortcut. The default is ⇧⌘X.</p>
-        <p>On a phone or tablet, go to Settings → Apps → Default Apps → Translation and choose PopTrans. Select text in a compatible app and tap Translate.</p>
-        <p>If your app has no translation menu, paste the text in the Workbench. If the panel asks you to refresh access, open PopTrans and select the text again.</p>
-
-        <h3>How do I ask a follow-up?</h3>
-        <p>Type a question below the translation or edit a suggested question, then send it. Changing the source or template, or closing the panel, ends the conversation.</p>
-
-        <h3>How do I keep a particular model?</h3>
-        <p>In Settings, select OpenAI or Gemini and turn off “Use recommended model” to keep the current model. You can also enter another model ID and save it. Prices may vary by model.</p>
-
-        <h3>Why did translation fail?</h3>
-        <p>Check your connection, service status, sharing permission, and access in Settings. Full does not increase service limits. If you use your own key, check your quota or billing with the provider.</p>
-
-        <h3>How do I restore access on another device?</h3>
-        <p>Use the App Store account that started the trial or purchased Full. Open Settings → Full Version → Restore Purchases. Restoring does not restart a trial. Older device-only trials cannot be restored on another device.</p>
-
-        <h3>How do I remove data?</h3>
-        <p>You can delete history and remove keys separately in the app. Uninstalling the app may leave keys in the system Keychain.</p>
-
-        <p>For details about data handling, read the <a href="/poptrans/en/privacy/">PopTrans Privacy Policy</a>.</p>
       </section>
     </article>
   </main>
